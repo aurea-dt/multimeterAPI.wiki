@@ -1,7 +1,7 @@
 #Digital multimeter API
 
-## Introduction
-## The API
+# Introduction
+# The API
     typedef struct
     {
         float value;
@@ -59,10 +59,10 @@
      	int setTimer(int mseconds);
 	    ADT_Multimeter(const char* portName, int speed, const char* settings);
     };
-### Configuration file
-## The GUI
+## Configuration file
+# The GUI
 * Meter Widget
 ![Meter Widget](https://github.com/aurea-dt/multimeterAPI/blob/master/doc/meter.png)
-###keyboard shortcuts
+##keyboard shortcuts
 * s = reset measurements
 * f = full screen mode 
