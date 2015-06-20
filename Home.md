@@ -60,9 +60,11 @@
 	    ADT_Multimeter(const char* portName, int speed, const char* settings);
     };
 ## Configuration file
+
 # The GUI
 * Meter Widget
-![Meter Widget](https://github.com/aurea-dt/multimeterAPI/blob/master/doc/meter.png)
+    ![Meter Widget](https://github.com/aurea-dt/multimeterAPI/blob/master/doc/meter.png)
+
 ##keyboard shortcuts
 * s = reset measurements
 * f = full screen mode 
