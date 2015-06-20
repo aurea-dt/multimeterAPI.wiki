@@ -61,6 +61,7 @@
     };
 ### Configuration file
 ## The GUI
+![Meter Widget](http://github.com/aurea-dt/multimeterAPI/blob/master/doc/meter.png)
 ###keyboard shortcuts
 * s = reset measurements
 * f = full screen mode 
