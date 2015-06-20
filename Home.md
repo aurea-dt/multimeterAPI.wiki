@@ -61,6 +61,7 @@
     };
 ### Configuration file
 ## The GUI
+* Meter Widget
 ![Meter Widget](https://github.com/aurea-dt/multimeterAPI/blob/master/doc/meter.png)
 ###keyboard shortcuts
 * s = reset measurements
